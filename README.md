@@ -48,15 +48,4 @@ word2vec_homework/
 
 `data/corpus.txt` 是一个按空格分词后的随机预料，用于训练演示用 Word2Vec 模型
 
-## 6. main.py 函数说明（零基础友好）
 
-- `load_corpus(data_path)`：
-读取文本语料，把每一行句子切分成词列表，返回训练可直接使用的数据结构。
-- `train_model(sentences)`：
-用语料训练 Word2Vec 模型，输出训练好的模型对象。
-- `plot_word_vectors(model, words, output_path)`：
-提取指定词的向量，用 PCA 降维到二维并画图，保存为 `png` 图片。
-- `parse_args()`：
-读取命令行参数，方便你改数据路径、模型保存路径和要展示的词。
-- `main()`：
-主流程控制函数，按顺序调用以上函数完成完整任务。
